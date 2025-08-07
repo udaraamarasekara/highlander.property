@@ -16,5 +16,5 @@ public class PropertyRequest {
 	
 	private Float areaSquareMeter;
 	
-    private Objective status;
+    private Objective objective;
 }
